@@ -1,0 +1,10 @@
+dist
+.env
+node_modules
+.vscode
+.DS_Store
+coverage
+npm-debug.log
+.gitignore.local
+.idea
+*.log
